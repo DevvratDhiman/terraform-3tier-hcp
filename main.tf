@@ -14,7 +14,7 @@ module "network" {
   subnets             = var.subnets
 }
 module "web" {
-  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/web?ref=v1.1.6"
+  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/web"
 
   public_ip_name      = var.public_ip_name
   resource_group_name = azurerm_resource_group.rg.name
