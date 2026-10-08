@@ -28,7 +28,6 @@ module "web" {
   admin_username      = local.admin_username
 
   admin_ssh_key = var.admin_ssh_key
-  private_key   = var.private_key
 }
 
 module "back" {
