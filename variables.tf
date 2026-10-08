@@ -28,8 +28,3 @@ variable "admin_ssh_key" {
   type      = string
   sensitive = true
 }
-
-variable "private_key" {
-  type      = string
-  sensitive = true
-}
