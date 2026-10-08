@@ -2,7 +2,7 @@ variable "project_name" {
   type = string
 }
 variable "location" {
-  type = map(string)
+  type = string
 }
 variable "vnet_name" {
   type = string
