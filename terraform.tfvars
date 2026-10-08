@@ -12,7 +12,7 @@ subnets = {
 vnet_name          = "vnet-chatapp"
 vnet_address_space = "10.0.0.0/16"
 project_name       = "3tier-app"
-location           = "Malaysia West"
+location           = "East Asia"
 
 #web
 
