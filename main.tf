@@ -4,7 +4,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 module "network" {
-  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/network?ref=dev"
+  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/network?ref=v1.1.0"
 
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
@@ -14,7 +14,7 @@ module "network" {
   subnets             = var.subnets
 }
 module "web" {
-  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/web?ref=dev"
+  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/web"
 
   public_ip_name      = var.public_ip_name
   resource_group_name = azurerm_resource_group.rg.name
@@ -31,7 +31,7 @@ module "web" {
 }
 
 module "back" {
-  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/backend?ref=dev"
+  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/backend?ref=v1.1.0"
 
   vm_name             = local.virtual_name
   nsg_name            = local.nsg_name
@@ -47,7 +47,7 @@ module "back" {
 }
 
 module "databa" {
-  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/database?ref=dev"
+  source = "git::ssh://git@github.com/DevvratDhiman/terraform-3tier-modules.git//modules/database?ref=v1.1.5"
 
   vm_name             = local.virtual_name
   nsg_name            = local.nsg_name
